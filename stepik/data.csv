@@ -1,0 +1,2 @@
+set key autotitle columnhead
+plot 'data.csv' using 1:2
