@@ -1,0 +1,5 @@
+FastQC/
+*.jar
+*.class
+*.zip
+*.log
